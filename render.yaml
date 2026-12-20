@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: wakeelsaab
+    runtime: docker
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LLM_PROVIDER
+        value: auto
